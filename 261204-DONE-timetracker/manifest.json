@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "objectiveprover.timetracker",
+  "name": "TimeTracker",
+  "version": "0.1.0",
+  "author": "Jaime",
+  "license": "MIT",
+  "description": "Time tracker in the bar, with a reminder when you're working untracked and a keep/discard prompt for time spent away.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "TimeTracker",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "idleMinutes": 5,
+      "forgetMinutes": 10,
+      "remindMinutes": 30
+    }
+  }
+}
